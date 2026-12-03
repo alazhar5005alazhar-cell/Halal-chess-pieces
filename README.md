@@ -1,2 +1,2 @@
 # Halal-chess-pieces
- هو مشروع لتخصيص قطع وخلفيات الشطرنج، من خلال تعديل التصاميم الأصلية وإزالة رمز الصليب من بعض القطع، لتوفير تصاميم بديلة قابلة للاستخدام على Chess.com وLichess عبر إضافات المتصفح.
+This is a project for customizing chess pieces and backgrounds by modifying the original designs—including the removal of the cross symbol from certain pieces—to provide alternative sets that can be used on Chess.com and Lichess via browser extensions.
